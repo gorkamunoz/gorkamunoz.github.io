@@ -31,7 +31,17 @@
     <header class="site-header wrap">
   <a class="brand" href="/">Gorka Muñoz-Gil</a>
 
-  <nav class="nav"><a href="/">about</a><a href="/publications/" class="is-active">publications</a><a href="/teaching/">teaching</a><a href="/assets/pdf/cv.pdf">cv</a>
+  <nav class="nav"><a href="/">about</a><a href="/publications/" class="is-active">publications</a><a href="/teaching/">teaching</a><details class="nav-menu">
+      <summary>code</summary>
+      <ul>
+        <li><a href="https://andichallenge.github.io/andi_datasets/" target="_blank" rel="noopener">andi-datasets</a></li>
+        <li><a href="https://florianfuerrutter.github.io/genQC/" target="_blank" rel="noopener">genQC</a></li>
+        <li><a href="https://qic-ibk.github.io/qdisc/" target="_blank" rel="noopener">QDisc</a></li>
+        <li><a href="https://github.com/gorkamunoz/andi-j/wiki" target="_blank" rel="noopener">AnDi-J</a></li>
+        <li><a href="https://gorkamunoz.github.io/rl_opts/" target="_blank" rel="noopener">rl_opts</a></li>
+      </ul>
+    </details>
+    <a href="/assets/pdf/cv.pdf">cv</a>
     <button class="theme-toggle" type="button">dark</button>
   </nav>
 </header>
@@ -54,7 +64,57 @@
     <span class="year-count" data-count=""></span>
   </div>
   <div class="block-body">
-    <ol class="bibliography"><li><div class="pub" id="munoz2026andij">
+    <ol class="bibliography"><li><div class="pub" id="de2026interpretable">
+
+  <div class="pub-thumb">
+    
+      <img src="/assets/img/qdisc_scars.png" alt="" loading="lazy" />
+    
+  </div>
+
+  <div class="pub-main">
+    
+      <div class="pub-title"><span class="pub-n"></span>Interpretable machine learning of quantum dynamics reveals slow scars in driven Rydberg arrays</div>
+
+      <div class="pub-authors">Schoulepnikoff, Paulin, Nautrup, Hendrik Poulsen, Serbyn, Maksym, Briegel, Hans J and <span class="me">Muñoz-Gil, Gorka</span></div>
+
+      <div class="pub-venue">
+        
+        
+        <span>
+          arXiv:2612.18565 &middot; 2026
+        </span>
+      </div>
+    
+
+    <div class="pub-links">
+      
+        <button type="button" data-toggle-target="abstract-de2026interpretable" aria-expanded="false">abstract</button>
+      
+      
+        <a href="https://arxiv.org/abs/2612.18565" target="_blank" rel="noopener">arXiv</a>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+
+    
+      <div class="pub-abstract" id="abstract-de2026interpretable"><p>Time-resolved projective measurements on quantum simulators can now access many-body dynamics in regimes that challenge classical methods. Yet extracting physical insight from such raw, stochastic data remains difficult. The main challenge is to find suitable observables that may help us characterize the wide variety of dynamical regimes these systems reach. Here we show that an interpretable generative model can identify such observables autonomously, and in doing so reveal dynamical phenomena that standard diagnostics miss. We introduce a variational autoencoder that compresses an entire time series of measurements into a few latent variables, while an autoregressive decoder generates samples at a user-specified time, even beyond the training window. We use this model to investigate a periodically driven chain of Rydberg atoms, where the model resolves the known frozen, thermalizing and scarred regimes without supervision. Most notably, it also discovers a regime that was undetected by commonly used time-averaged observables. This regime exhibits slow, high-quality scars without further Hamiltonian engineering, potentially enabling their realization in Rydberg quantum simulators. Our results highlight time-resolved representation learning as an efficient and powerful tool for discovering and characterizing dynamical phenomena directly from raw measurement data.</p></div>
+    
+
+    
+  </div>
+
+</div>
+</li>
+<li><div class="pub" id="munoz2026andij">
 
   <div class="pub-thumb">
     
@@ -276,9 +336,13 @@
 
       <div class="pub-venue">
         
+          
+            <span class="tag">Commun. Phys.</span>
+          
+        
         
         <span>
-          arXiv:2604.16015 &middot; 2026
+          Communications Physics &middot; 2026
         </span>
       </div>
     
@@ -376,15 +440,19 @@
 
   <div class="pub-main">
     
-      <div class="pub-title"><span class="pub-n"></span>Disentanglement by means of action-induced representations</div>
+      <div class="pub-title"><span class="pub-n"></span>Disentanglement in action-induced representation learning</div>
 
       <div class="pub-authors"><span class="me">Muñoz-Gil, Gorka</span>, Nautrup, Hendrik Poulsen, Majumder, Arunava, Schoulepnikoff, Paulin, Fürrutter, Florian, Krumm, Marius and Briegel, Hans J</div>
 
       <div class="pub-venue">
         
+          
+            <span class="tag">TMLR</span>
+          
+        
         
         <span>
-          arXiv:2602.06741 &middot; 2026
+          Transactions on Machine Learning Research &middot; 2026
         </span>
       </div>
     
@@ -2351,7 +2419,7 @@
 
     </main>
     <footer class="site-footer wrap">
-  <span>Gorka Muñoz-Gil &middot; Universität Innsbruck &middot; updated 2026-10-29</span>
+  <span>Gorka Muñoz-Gil &middot; Universität Innsbruck &middot; updated 2026-12-23</span>
   <nav>
     <a href="https://scholar.google.com/citations?user=DdmBhysAAAAJ">scholar</a>
     <a href="https://orcid.org/0000-0001-9223-0660">orcid</a>

@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* ==========================================================================
    Tokens
    Black, white and one blue. Everything is square.
@@ -184,6 +185,60 @@ img.emoji {
 .nav a.is-active {
   background: var(--ink);
   color: var(--paper);
+}
+
+/* "code" drop-down: a <details> that opens a bordered list under the label */
+.nav-menu {
+  position: relative;
+}
+
+.nav-menu summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0 0.15rem;
+  color: var(--ink);
+}
+
+.nav-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.nav-menu summary::after {
+  content: " ▾";
+  font-size: 0.75em;
+}
+
+.nav-menu[open] summary::after {
+  content: " ▴";
+}
+
+.nav-menu summary:hover {
+  background: var(--blue);
+  color: var(--on-blue);
+}
+
+.nav-menu[open] summary {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.nav-menu ul {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  z-index: 10;
+  min-width: 11rem;
+  margin: 0;
+  padding: 0.3rem 0;
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+}
+
+.nav-menu li a {
+  display: block;
+  padding: 0.15rem 0.7rem;
+  white-space: nowrap;
 }
 
 .theme-toggle {

@@ -28,6 +28,22 @@
     try { localStorage.setItem(STORE, next); } catch (e) { /* ignore */ }
   }
 
+  /* ------------------------------------------------------ nav drop-down */
+  /* Close an open <details class="nav-menu"> on an outside click or Escape. */
+  function initNavMenus() {
+    var menus = document.querySelectorAll(".nav-menu");
+    if (!menus.length) return;
+    document.addEventListener("click", function (e) {
+      menus.forEach(function (m) { if (m.open && !m.contains(e.target)) m.open = false; });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      menus.forEach(function (m) {
+        if (m.open) { m.open = false; m.querySelector("summary").focus(); }
+      });
+    });
+  }
+
   /* ------------------------------------------------- publication toggles */
   function initPubToggles() {
     document.querySelectorAll("[data-toggle-target]").forEach(function (btn) {
@@ -224,6 +240,7 @@
   ready(function () {
     var btn = document.querySelector(".theme-toggle");
     if (btn) btn.addEventListener("click", toggleTheme);
+    initNavMenus();
     initPubToggles();
     initNumbering();
     initTrace();
